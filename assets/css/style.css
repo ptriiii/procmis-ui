@@ -1,0 +1,138 @@
+body {
+  background-image: url('../images/ptri_building_blurred.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px #0001;
+    padding: 5px 16px; /* Reduced padding */
+    margin-bottom: 20px; /* Add space below card */
+}
+.chart-container {
+    position: relative;
+    height: 300px;
+    padding-top: 10px;
+}
+.side-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #343a40;
+  color: #fff;
+  padding-top: 60px;
+  z-index: 1000;
+  transition: transform 0.3s ease;
+  transform: translateX(-100%);
+}
+.side-nav.show {
+  transform: translateX(0);
+}
+.side-nav .nav-link {
+  color: #fff;
+  padding: 15px 25px;
+  display: block;
+  text-decoration: none;
+}
+.side-nav .nav-link.active {
+  background: #007bff;
+  color: #fff;
+}
+.side-nav-toggle {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  z-index: 1100;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.main-content {
+  transition: all 0.2s ease;
+  margin-left: 0 !important;
+}
+.navbar {
+  width: 100vw;
+  left: 0;
+  position: relative;
+  z-index: 1050;
+}
+tr.clickable-row:hover {
+  background-color: #f1f9ff;
+  cursor: pointer;
+}
+.container-fluid.px-4,
+.container-fluid.px-4.mt-3,
+.container-fluid.px-4.mb-4 {
+    margin-top: 10px !important;
+}
+
+/* Appended to the end of the file */
+.delivery-timeline {
+    position: relative;
+    padding-left: 30px; 
+    margin-top: 20px;
+    margin-bottom: 0;
+    max-width: 100%;
+    overflow-y: auto;         /* Enable vertical scrolling */
+    overflow-x: hidden;
+    box-sizing: border-box;
+    max-height: 180px;        /* Adjust this value as needed to fit your card */
+}
+
+.delivery-timeline::before {
+    content: '';
+    position: absolute;
+    left: 8px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: #e9ecef;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 18px; /* reduced from 25px for tighter fit */
+    /* Prevent overflow */
+    max-width: 95%;
+    word-break: break-word;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -1px;
+    top: 2px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    z-index: 2;
+}
+
+.timeline-dot.red { background-color: #dc3545; }
+.timeline-dot.orange { background-color: #fd7e14; }
+.timeline-dot.gray { background-color: #adb5bd; }
+
+.timeline-content {
+    padding-left: 25px; 
+    /* Prevent content from overflowing card */
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.timeline-content strong {
+    display: block;
+    font-weight: 600;
+}
